@@ -23,7 +23,7 @@ export default function Header({
         </p> */}
         <div>
           <h1 className="text-4xl font-black tracking-tight sm:text-5xl">
-            Rock. Paper. Jomar.
+            Rock. Paper. Scissors.
           </h1>
           <p
             className={`mt-2 max-w-2xl text-sm sm:text-base ${isSunsetTheme ? "text-slate-600" : "text-slate-300"}`}
